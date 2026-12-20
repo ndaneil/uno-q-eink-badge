@@ -46,7 +46,7 @@ I could then connect the Uno Q and test if my PCB actually worked:
 Using Claude, I wrote a small test app to see if everything worked:
 <p align="center"><img src="./images/test-ok.jpg" width="80%"></p>
 To my surprise, everything worked. With that done, I could move on to designing the casing in Autodesk Fusion:
-<p align="center"><img src="./images/fusion.jpg" width="80%"></p>
+<p align="center"><img src="./images/fusion.png" width="80%"></p>
 I opted for a case which covers the back of the badge only, while keeping the PCB asc the top cover of the housing. I have added four holes at the corners of the Eink display panel to both the PCB and the housing. With the holes in the housing, I added brass heat insert nuts.
 After 3D printing the case: 
 <p align="center"><img src="./images/casing-1.jpg" width="80%"></p>
