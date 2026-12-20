@@ -67,7 +67,7 @@ To run the software, the Arduino App Lab is needed. Setting up the Arduino uno Q
 The Uno Q Apps created are available in this project's GitHub repository. As mentioned earlier, I used Claude to create a test app. Additionally, I have used AI to write the other app as well, which is the main badge app.
 The app has a setup screen:
 <p align="center"><img src="./images/sw-menu.jpg" width="80%"></p>
-It is possible to set the animation type, the sensitivity of the nearby badge detection (RSSI theshold), and change the name displayed on the badge:
+It is possible to set the animation type, the sensitivity of the nearby badge detection (RSSI threshold), and change the name displayed on the badge:
 <p align="center"><img src="./images/sw-name-edit.jpg" width="80%"></p>
 After setting my name, I was ready to test out the nearby badge detection functionality:
 <p align="center"><img src="./images/sw-badge-main.jpg" width="80%"></p>
@@ -80,7 +80,7 @@ With the main function of the badge tested, I could power off both devices. Sinc
 With that, both the hardware, and the software part of the project was complete.
 
 # Next steps
-While I have originally designed this badge for the Autodesk University 2027 Product contest, I can imagine many use cases where a portable linux computer with an E-ink display may be handy. In the future, I want to add more functionality to the display beyond being used as a conference badge. Displaying metrics, running programs, or even a terminal should be possible.
+While I have originally designed this badge for the Autodesk University 2027 Product contest, I can imagine many use cases where a portable Linux computer with an E-ink display may be handy. In the future, I want to add more functionality to the display beyond being used as a conference badge. Displaying metrics, running programs, or even a terminal should be possible.
 
 # A note on licenses
 All third-party brands (including brand names, logos, trademarks and icons) remain the property of their respective owners. 
