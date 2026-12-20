@@ -1,0 +1,28 @@
+services:
+  ble-badge:
+    pull_policy: build
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # root inside the container = allowed by the host's BlueZ and logind
+    # D-Bus policies (needed for advertising, GATT and power-off).
+    user: "0:0"
+    cap_drop:
+      - ALL
+    cap_add:
+      - DAC_OVERRIDE  # create the socket even if data/ is owned by the app user
+      - FOWNER
+    environment:
+      BADGE_ADAPTER: "${BADGE_ADAPTER:-hci0}"
+      BADGE_SOCKET: /data/ble.sock
+    volumes:
+      - "${APP_HOME}/data/ble-badge:/data"
+      - "/run/dbus/system_bus_socket:/run/dbus/system_bus_socket"
+    init: true
+    healthcheck:
+      test: ["CMD", "python", "/service/healthcheck.py"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 20s
+    stop_grace_period: 10s

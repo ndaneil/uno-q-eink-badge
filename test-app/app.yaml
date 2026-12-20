@@ -1,0 +1,4 @@
+name: E-ink Board Self-Test
+description: Tests the 5 buttons, 12 WS2812B LEDs and the 4.2" 400x300 e-ink display on the UNO Q e-ink shield.
+icon: 🧪
+bricks: []

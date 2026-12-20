@@ -1,0 +1,5 @@
+name: Conference Badge
+description: E-ink name badge with BLE proximity detection - LEDs light up when another badge is close.
+icon: 🪪
+bricks:
+  - local:ble_badge: {}

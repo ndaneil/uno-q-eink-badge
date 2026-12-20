@@ -1,0 +1,7 @@
+id: local:ble_badge
+name: BLE Badge
+description: Advertises the badge over BLE with a readable/writable name characteristic, scans for other badges, and can power off the host.
+variables:
+  - name: BADGE_ADAPTER
+    default_value: hci0
+    description: BlueZ adapter to use.
